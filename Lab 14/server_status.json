@@ -1,0 +1,58 @@
+{
+  "before": {
+    "connections": {
+      "current": 3,
+      "available": 999997,
+      "totalCreated": 3,
+      "rejected": 0,
+      "active": 2,
+      "queuedForEstablishment": 0,
+      "establishmentRateLimit": {
+        "rejected": 0,
+        "exempted": 0,
+        "interruptedDueToClientDisconnect": 0
+      },
+      "threaded": 3,
+      "exhaustIsMaster": 0,
+      "exhaustHello": 0,
+      "awaitingTopologyChanges": 1,
+      "loadBalanced": 0
+    },
+    "opcounters": {
+      "insert": 500,
+      "query": 11,
+      "update": 0,
+      "delete": 1,
+      "getmore": 0,
+      "command": 28
+    }
+  },
+  "after": {
+    "connections": {
+      "current": 3,
+      "available": 999997,
+      "totalCreated": 3,
+      "rejected": 0,
+      "active": 2,
+      "queuedForEstablishment": 0,
+      "establishmentRateLimit": {
+        "rejected": 0,
+        "exempted": 0,
+        "interruptedDueToClientDisconnect": 0
+      },
+      "threaded": 3,
+      "exhaustIsMaster": 0,
+      "exhaustHello": 0,
+      "awaitingTopologyChanges": 1,
+      "loadBalanced": 0
+    },
+    "opcounters": {
+      "insert": 500,
+      "query": 1331,
+      "update": 0,
+      "delete": 1,
+      "getmore": 0,
+      "command": 33
+    }
+  }
+}

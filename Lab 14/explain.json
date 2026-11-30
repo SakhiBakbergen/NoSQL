@@ -1,0 +1,16 @@
+{
+  "no_index": {
+    "stage": "COLLSCAN",
+    "nReturned": 1,
+    "totalDocsExamined": 500,
+    "totalKeysExamined": 0,
+    "executionTimeMillis": 1
+  },
+  "index": {
+    "stage": "IXSCAN",
+    "nReturned": 1,
+    "totalDocsExamined": 1,
+    "totalKeysExamined": 1,
+    "executionTimeMillis": 5
+  }
+}

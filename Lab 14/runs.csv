@@ -1,0 +1,7 @@
+phase,run,requests,errors,elapsed_s,throughput_rps
+no_index,1,200,0,0.048,4169.98
+no_index,2,200,0,0.0472,4235.92
+no_index,3,200,0,0.0605,3306.15
+index,1,200,0,0.0369,5427.11
+index,2,200,0,0.0337,5938.33
+index,3,200,0,0.0342,5852.64
